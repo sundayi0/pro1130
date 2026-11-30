@@ -1,15 +1,22 @@
 <Doctype html>
   <html><head><title>윈도우 제어 함수 활용 </title></head>
     <script>
-      let timerID = null;
-      function startTimer(time)  //타이머 시작 함수
-      {
-        timerId = setTimeout("load('https://www.naver.com')",time);
-        doucument.getElementById("link").title = "타이머 작동 시작..");        
-      }
-      function cancelTimer()  //타이머 취소함수
-      {  if(timerID !=null) clearTimeout(timerID);  //타이머 중단   }
-      function load(url) { wndow.locatopn=url;}
+  let timerID=null;
+function startTimer(time) {
+	// 타이머 시작
+	timerID = setTimeout("load('http://www.naver.com')", time);
+
+	// 이미지에 마우스 올리면 나타내는 툴팁 메시지
+	document.getElementById("img").title = "타이머 작동 시작...";
+}
+function cancelTimer() {
+	if(timerID !=null) 
+		clearTimeout(timerID); // 타이머 중단
+}
+function load(url) {
+	window.location = url; // 현재 윈도우에  url 사이트 로드 
+}
+
     </script>
     <body> <br>
     <img id = "link" src = img1.png  width=200 height=200
